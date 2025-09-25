@@ -1,0 +1,164 @@
+[
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ClientController.ClientController",
+    "Method": "CreateClient",
+    "RelativePath": "Api/Client/CreateClient",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "client",
+        "Type": "Double_V_Partner_Facturacion.DTOs.Client.ClientCreateRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ClientController.ClientController",
+    "Method": "Delete",
+    "RelativePath": "Api/Client/Delete/{clientId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ClientController.ClientController",
+    "Method": "GetClients",
+    "RelativePath": "Api/Client/GetCLients",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ClientController.ClientController",
+    "Method": "UpdateClient",
+    "RelativePath": "Api/Client/UpdateClient/{clientId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "clientUpdate",
+        "Type": "Double_V_Partner_Facturacion.DTOs.Client.ClientUpdateRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.InvoiceController.InvoiceController",
+    "Method": "CreateInvoice",
+    "RelativePath": "Api/Invoice/CreateInvoice",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "createInvoice",
+        "Type": "Double_V_Partner_Facturacion.DTOs.Invoice.CreateInvoiceRequestDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.InvoiceController.InvoiceController",
+    "Method": "GetInvoices",
+    "RelativePath": "Api/Invoice/GetInvoices",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ProductController.ProductController",
+    "Method": "CreateProduct",
+    "RelativePath": "Api/Product/CreateProduct",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "productRequest",
+        "Type": "Double_V_Partner_Facturacion.DTOs.Products.CreateProductRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ProductController.ProductController",
+    "Method": "DeleteProduct",
+    "RelativePath": "Api/Product/DeleteProduct/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ProductController.ProductController",
+    "Method": "GetProducts",
+    "RelativePath": "Api/Product/GetProducts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Double_V_Partner_Facturacion.Controllers.ProductController.ProductController",
+    "Method": "UpdateProduct",
+    "RelativePath": "Api/Product/UpdateProduct/{ProductId}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ProductId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "productRequest",
+        "Type": "Double_V_Partner_Facturacion.DTOs.Products.UpdateProduct",
+        "IsRequired": true
+      },
+      {
+        "Name": "ProductId",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
